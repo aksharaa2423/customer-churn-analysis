@@ -1,0 +1,6 @@
+Customer Churn Analysis
+Objective - To analyze customer churn patterns and idnetify factors affecting customer retention
+INSIGHTS
+1. One year contracts were high when compared to others
+2.Majority customers have not churned 
+3.Credit card transactions were high
